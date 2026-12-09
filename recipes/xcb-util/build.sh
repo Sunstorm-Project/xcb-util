@@ -1,7 +1,7 @@
 PKG_CODE="SSTxcbu"
 VERSION="0.4.1"
 URL="https://xorg.freedesktop.org/archive/individual/lib/xcb-util-0.4.1.tar.xz"
-SHA256=""
+SHA256="5abe3bbbd8e54f0fa3ec945291b7e8fa8cfd3cccc43718f8758430f94126e512"
 
 build_xcb_util() {
     banner "Building: xcb-util ${VERSION}"
